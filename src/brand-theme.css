@@ -1,0 +1,101 @@
+/* Servora CRM identity and shared visual roles. */
+:root {
+  --canvas: #f3f5fa;
+  --surface: #fff;
+  --subtle: #f7f9fd;
+  --ink: #17243b;
+  --text: #34445e;
+  --muted: #596980;
+  --border: #dfe5ee;
+  --primary: #284fd1;
+  --primary-hover: #2143b6;
+  --accent-soft: #e8eeff;
+  --nav: #14233f;
+  --green: #087b60;
+  --success-soft: #e6f4ed;
+  --warning: #95631e;
+  --danger: #b9464a;
+  --chart-sale: #3459d2;
+  --chart-paid: #219578;
+  --shadow-card: 0 2px 5px #1a315709;
+}
+body { background: var(--canvas); }
+.brand-mark, .platform-brand > span { background: #315ce3; border-radius: 10px; color: white; }
+.brand-mark svg { transform: none; }
+.brand strong { color: #fff; font-size: 22px; font-weight: 750; letter-spacing: -.035em; }
+.brand strong span, .platform-wordmark-accent { color: #a9c0ff; }
+.brand small { color: #becbe1; }
+.sidebar { background: var(--nav); }
+.sidebar .workspace { background: #223658; border-color: #354b70; }
+.sidebar .workspace-icon { background:#324b77; color:#c5d7ff; }
+.sidebar .workspace strong { color: #eef3ff; }
+.sidebar .workspace small, .sidebar .nav-label { color: #9fb1d1; }
+.sidebar .nav-item { color: #bccbe4; }
+.sidebar .nav-item.active { background: #2f4b81; color:#fff; box-shadow: inset 0 0 0 1px #4564a1; }
+.sidebar .nav-item.active svg { color:#d6e3ff; }
+.sidebar .nav-item:hover:not(.active) { background: #263c62; color: #fff; }
+.sidebar .nav-item .count { border-color: var(--nav); background:#5275cc; color:#fff; }
+.sidebar .trial { background:#24395e; border-color:#3b527c; }
+.sidebar .trial-progress i { background:#91b0ff; }
+.sidebar .trial-dot { background:#a4bcff; }
+.sidebar .trial button { color:#b8cdff; }
+.content .heading h1 { color: var(--ink); font-weight: 700; letter-spacing: -.035em; }
+.card { border-color:var(--border); border-radius:11px; box-shadow:var(--shadow-card); }
+.btn.primary { background:var(--primary); color:#fff; box-shadow:0 2px 5px #284fd125; }
+.btn.primary:hover { background:var(--primary-hover); }
+.btn.primary:active { background:#18399f; }
+.btn.light { border-color:#d5deeb; }
+.btn.light:hover { background:#f0f4ff; border-color:#c4d2f2; }
+.icon-btn:hover { background:#eaf0fc; color:var(--primary); }
+.link,.mini-link { color:var(--primary); }
+input,select,textarea { border-color:#d0d9e8; accent-color:var(--primary); }
+input:focus,select:focus,textarea:focus { border-color:var(--primary); }
+.avatar { background:#e6ecfb!important; color:#3e5290!important; }
+.status-metrics,.payment-metrics { border:0; background:transparent; gap:11px; overflow:visible; border-radius:0; }
+.dashboard-metrics .metric.clickable { border:1px solid var(--border); border-radius:11px; background:#fff; box-shadow:var(--shadow-card); min-height:134px; padding:17px 16px; }
+.dashboard-metrics .metric.clickable:hover { background:#f7f9ff; border-color:#adbfea; box-shadow:0 3px 10px #2a4a9310; }
+.dashboard-metrics .metric.clickable:active { background:#edf2ff; }
+.dashboard-metrics .status-metrics .metric.clickable:first-child { background:#fff; border-color:var(--border); color:var(--ink); }
+.dashboard-metrics .status-metrics .metric.clickable:first-child:hover { background:#f7f9ff; border-color:#adbfea; }
+.dashboard-metrics .metric-top .metric-icon { background:#e8eeff!important; color:var(--primary); border-radius:8px; width:33px; height:33px; display:grid; place-items:center; }
+.dashboard-metrics .metric-top .metric-icon.green,.dashboard-metrics .metric-top .metric-icon.teal { background:var(--success-soft)!important; color:var(--green); }
+.dashboard-metrics .metric-top .metric-icon.amber { background:#fff2dc!important; color:var(--warning); }
+.dashboard-metrics .metric-top .metric-icon.rose { background:#fae9eb!important; color:var(--danger); }
+.dashboard-metrics .metric.clickable .metric-label { font-size:12px; font-weight:600; }
+.dashboard-metrics .metric.clickable strong { font-weight:700; }
+.dashboard-metrics .payment-metrics .metric:first-child { background:#f8faff; }
+.finance-executive-main { background:#fff; color:var(--ink); border-right:1px solid var(--border); }
+.finance-executive-label { color:var(--text); }
+.finance-executive-label svg { color:var(--primary); }
+.finance-executive-main p { color:var(--muted); }
+.finance-executive-equation { color:var(--muted); border-top-color:var(--border); }
+.bar.sales,.blue-dot,.trend-bar-pair i:first-child,.trend-legend span:first-child i { background:var(--chart-sale); }
+.bar.paid,.mint-dot,.trend-bar-pair i:nth-child(2),.trend-legend span:nth-child(2) i,.finance-chart-bar.income,.finance-chart-legend i { background:var(--chart-paid); }
+.payment-progress i { background:var(--chart-paid); }
+.analytics-ring { background:conic-gradient(var(--primary) 0 var(--ratio),#e1e8f6 var(--ratio) 100%); }
+.analytics-conversion-legend>div:first-child i { background:var(--primary)!important; }
+.analytics-conversion-legend>div:nth-child(2) i { background:#e1e8f6!important; }
+.board-shell { background:#eaf0f9; border-color:#dbe4f2; }
+.kanban-col { background:#e2eaf7; border-color:#d8e2f1; }
+.deal-card { border-color:#d3ddec; }
+.deal-card:hover { border-color:#9cb3eb; background:#fafdff; }
+.setting-status.enabled,.platform-status.active { color:var(--green); background:var(--success-soft); }
+.activity-history-icon.green { background:var(--success-soft); color:var(--green); }
+.platform-notice { background:var(--success-soft); border-color:#d0e4d9; color:var(--green); }
+.setting-toggle input { accent-color:var(--primary); }
+.dashboard-calendar-grid button.endpoint { background:var(--primary); color:white; }
+.dashboard-calendar-grid button.between { background:var(--accent-soft); color:var(--primary); }
+.platform-nav button.active { background:#2f4b81; box-shadow:inset 0 0 0 1px #4564a1; }
+.platform-brand strong { letter-spacing:-.035em; font-size:20px; font-weight:750; }
+.platform-metric:hover,.platform-revenue:hover { background:#f7f9ff; border-color:#adbfea; }
+.platform-metric svg,.platform-revenue svg,.platform-company-icon,.platform-admin-tag { color:var(--primary); }
+.platform-company-icon { background:var(--accent-soft); }
+.platform-top,.topbar { background:#fff; border-bottom-color:var(--border); }
+::selection { background:#dce6ff; color:var(--ink); }
+@media(max-width:600px) {
+  .dashboard-metrics .metric.clickable { min-height:125px; padding:12px; }
+  .dashboard-metrics .status-metrics .metric.clickable:last-child { grid-column:1/-1; }
+  .dashboard-metrics .payment-metrics .metric.clickable { min-height:118px; }
+}
+@media(max-width:900px){.finance-executive-main{border-right:0;border-bottom:1px solid var(--border)}}
+@media(prefers-reduced-motion:reduce){.metric.clickable,.btn,.sidebar,.nav-item{transition:none!important}}
